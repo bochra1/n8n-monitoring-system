@@ -1,0 +1,20 @@
+version: "3"
+
+services:
+  n8n:
+    image: n8nio/n8n
+    ports:
+      - "5678:5678"
+    volumes:
+      - ./n8n_data:/home/node/.n8n
+      - /var/log:/var/log
+      - /home/bl/n8n-project:/mnt/project
+    user: node
+    restart: always
+    environment:
+      - N8N_SMTP_HOST=smtp.gmail.com
+      - N8N_SMTP_PORT=587
+      - N8N_SMTP_USER=ton_email@gmail.com
+      - N8N_SMTP_PASS=ton_mdp_app
+      - N8N_SMTP_SENDER="n8n bochra.labben890@gmail.com"
+

@@ -1,0 +1,13 @@
+- name: Check nginx service locally
+  hosts: webservers
+  gather_facts: yes
+  tasks:
+    - name: Get nginx status
+      command: systemctl is-active nginx
+      register: nginx_status
+      ignore_errors: yes
+
+    - name: Save status to local file
+      copy:
+        content: "{{ ansible_date_time.date }} {{ ansible_date_time.time }} - nginx status: {{ nginx_status.stdout }}\n"
+        dest: "/home/bl/n8n-project/n8n_data/test.log"
