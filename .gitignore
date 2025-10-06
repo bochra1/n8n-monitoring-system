@@ -1,0 +1,42 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+logs/
+n8nEventLog*.log
+
+# Env files
+.env
+.env.*
+
+# SQLite Database
+*.sqlite
+*.sqlite-journal
+
+# Docker
+**/crash.journal
+docker-compose.override.yml
+docker-compose*.log
+
+# n8n runtime files
+n8n_data/
+binaryData/
+.git/
+ssh/
+*.bak
+*.swp
+*.tmp
+
+# VS Code or editor folders
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
