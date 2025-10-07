@@ -12,9 +12,9 @@ services:
     user: node
     restart: always
     environment:
-      - N8N_SMTP_HOST=smtp.gmail.com
-      - N8N_SMTP_PORT=587
-      - N8N_SMTP_USER=ton_email@gmail.com
-      - N8N_SMTP_PASS=ton_mdp_app
-      - N8N_SMTP_SENDER="n8n bochra.labben890@gmail.com"
+      - N8N_SMTP_HOST=${N8N_SMTP_HOST}
+      - N8N_SMTP_PORT=${N8N_SMTP_PORT}
+      - N8N_SMTP_USER=${N8N_SMTP_USER}
+      - N8N_SMTP_PASS=${N8N_SMTP_PASS}
+      - N8N_SMTP_SENDER=${N8N_SMTP_SENDER}
 
