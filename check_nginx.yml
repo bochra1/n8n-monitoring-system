@@ -11,3 +11,8 @@
       copy:
         content: "{{ ansible_date_time.date }} {{ ansible_date_time.time }} - nginx status: {{ nginx_status.stdout }}\n"
         dest: "/home/bl/n8n-project/n8n_data/test.log"
+
+    - name: Debug nginx status
+      debug:
+        msg: "NGINX status: {{ nginx_status.stdout }}"
+

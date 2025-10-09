@@ -40,3 +40,7 @@ ssh/
 .DS_Store
 Thumbs.db
 
+monitoring/grafana/grafana.db
+monitoring/grafana/pdf/
+monitoring/grafana/png/
+monitoring/grafana/csv/
